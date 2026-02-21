@@ -1,0 +1,180 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.navbar{
+    background:#777;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    padding:14px;
+    text-align:center;
+}
+
+.nav-container a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.hero{
+    background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085') center/cover no-repeat;
+    height:420px;
+    display:flex;
+    align-items:center;
+    padding-left:80px;
+    color:white;
+}
+
+.hero h1{
+    font-size:56px;
+    font-weight:bold;
+}
+
+.section{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.section h2{
+    font-size:32px;
+    margin-bottom:30px;
+}
+
+.team{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.team img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+}
+
+.about-container{
+    display:flex;
+    gap:25px;
+    margin-top:20px;
+}
+
+.about-text{
+    flex:1;
+    background:#777;
+    color:white;
+    padding:25px;
+    text-align:left;
+    line-height:1.7;
+}
+
+.projects{
+    flex:1;
+}
+
+.project{
+    background:#e5e5e5;
+    margin-bottom:15px;
+    padding:20px;
+    font-weight:bold;
+    text-align:left;
+}
+
+.tech-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    width:260px;
+    background:white;
+    border-radius:8px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    border-radius:6px;
+}
+
+.card h4{
+    margin:12px 0 6px;
+}
+
+.btn{
+    display:block;
+    background:#e53935;
+    color:white;
+    padding:10px;
+    margin-top:12px;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+footer{
+    background:#c58ac5;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+
+footer a{
+    color:blue;
+    display:block;
+    margin-top:5px;
+}
+
+@media(max-width:992px){
+    .about-container{
+        flex-direction:column;
+    }
+}
+
+@media(max-width:768px){
+    .hero{
+        height:240px;
+        padding-left:25px;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .team{
+        gap:25px;
+    }
+
+    .card{
+        width:100%;
+        max-width:320px;
+    }
+}
+.project img{
+    width:100%;
+    display:block;
+    margin-bottom:8px;
+    border-radius:4px;
+}
+
+.project p{
+    font-weight:bold;
+}
